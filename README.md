@@ -1,4 +1,4 @@
-# Hi there, I'm Muluk 👋 (@kangmul)
+# Hi there, I'm Muluk 👋
 
 ### 💻 Full-Stack Developer & Business Analyst
 
@@ -21,4 +21,4 @@ Bridging the gap between complex business requirements and scalable technical so
 ---
 
 ### 📫 Connect With Me
-* Telegram / Socials: **@mulukd**
+* Telegram / Socials: None
